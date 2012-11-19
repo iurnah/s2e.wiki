@@ -2,27 +2,18 @@ S2E is a platform for writing tools that analyze the properties and behavior of 
 
 S2E’s novelty consists of its ability to scale to large real systems, such as a full Windows stack. S2E is based on two new ideas:
 
-    1. Selective symbolic execution, a way to automatically
-       minimize the amount of code that has to be executed
-       symbolically given a target analysis; and
+1. Selective symbolic execution, a way to automatically minimize the amount of code that has to be executed symbolically given a target analysis; and
 
-    2. Relaxed execution consistency models, a way to make
-       principled performance/accuracy trade-offs in complex
-       analyses.
+2. Relaxed execution consistency models, a way to make principled performance/accuracy trade-offs in complex
+analyses.
 
 These techniques give S2E three key abilities:
 
-    1. to simultaneously analyze entire families of execution
-       paths, instead of just one execution at a time;
+1. to simultaneously analyze entire families of execution paths, instead of just one execution at a time;
     
-    2. to perform the analyses in-vivo within a real software
-       stack—user programs, libraries, kernel, drivers, etc.—
-       instead of using abstract models of these layers; and
-       to operate directly on binaries, thus being able to analyze
-       even proprietary software.
+2. to perform the analyses in-vivo within a real software stack—user programs, libraries, kernel, drivers, etc.— instead of using abstract models of these layers; and to operate directly on binaries, thus being able to analyze even proprietary software.
 
-Conceptually, S2E is an automated path explorer with modular path analyzers: the explorer drives the target system down all execution paths of interest, while analyzers check properties of each such path (e.g., to look for bugs) or simply collect information (e.g., count page faults). Desired paths can be specified in multiple ways, and S2E users can either combine existing
-analyzers to build a custom analysis tool, or write new analyzers using the S2E API.
+Conceptually, S2E is an automated path explorer with modular path analyzers: the explorer drives the target system down all execution paths of interest, while analyzers check properties of each such path (e.g., to look for bugs) or simply collect information (e.g., count page faults). Desired paths can be specified in multiple ways, and S2E users can either combine existing analyzers to build a custom analysis tool, or write new analyzers using the S2E API.
 
 S2E helps make analyses based on symbolic execution practical for large software that runs in real environments, without requiring explicit modeling of these environments.
 
